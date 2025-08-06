@@ -1,0 +1,2 @@
+# Quantum-Machine-Learning-for-Phenotypic-Image-Classification-in-Drug-Screening-
+The application of Quantum Machine Learning (QML) to classify drug-induced phenotypic responses in human breast cancer cells, using microscopy images from the BBBC021 dataset. The primary objective is to predict the Mode of Action (MoA) of drug compounds, enabling early-stage toxicity screening and accelerating drug discovery.
