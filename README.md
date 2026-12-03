@@ -33,7 +33,7 @@ The experiments encode DAPI, tubulin, and actin channels into quantum circuits, 
    ```
 
    If unset, the notebooks look for the three folders in the current working directory.
-4. Open either notebook in Jupyter and run its cells. Checkpoints and generated accuracy CSV files are written alongside the notebook.
+4. Open either notebook in Jupyter and run its cells. Checkpoints are written alongside the notebook; generated accuracy CSV files are written to `results/`.
 
 The full microscopy images, generated pickle files, Excel metadata, checkpoints, and notebook execution outputs are intentionally not committed. See [`.gitignore`](.gitignore).
 
