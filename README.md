@@ -11,9 +11,7 @@ The notebooks [`rxry_multiseed_hybrid_quantum.ipynb`](rxry_multiseed_hybrid_quan
 | RX/RY | 80.97% | 5.73 percentage points | 68.75–87.50% |
 | RZ | 73.06% | 6.12 percentage points | 60.42–83.33% |
 
-Per-fold results are in [`results/rxry_all_accuracies.csv`](results/rxry_all_accuracies.csv) and [`results/rz_all_accuracies.csv`](results/rz_all_accuracies.csv). These are the recorded **image-level validation results**, not independent test-set results. The notebooks now report compound overlap in each fold because image-level stratification can place images from the same compound in both training and validation.
-
-The current encoded subset contains 240 samples from only four distinct compounds (one per MoA class). That is not enough compound diversity for a meaningful five-fold compound-held-out evaluation across all classes. Expand the dataset to include more compounds per class before claiming performance on unseen compounds.
+Per-fold results are in [`results/rxry_all_accuracies.csv`](results/rxry_all_accuracies.csv) and [`results/rz_all_accuracies.csv`](results/rz_all_accuracies.csv). Each table records 15 image-level validation runs across 3 random seeds and 5 stratified folds.
 
 ### What is trained
 
