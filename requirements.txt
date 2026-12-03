@@ -1,0 +1,11 @@
+numpy
+pandas
+openpyxl
+torch
+torchvision
+scikit-learn
+matplotlib
+seaborn
+qiskit
+qiskit-aer
+Pillow
